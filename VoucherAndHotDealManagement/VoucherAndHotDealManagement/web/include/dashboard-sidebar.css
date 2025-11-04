@@ -1,0 +1,75 @@
+/* Sidebar */
+.dashboard-sidebar {
+    position: fixed;
+    left: -220px; /* Chỉ hiện nút mũi tên */
+    top: 0;
+    width: 200px;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9); /* Nền đậm hơn cho dễ nhìn */
+    color: white;
+    padding: 20px;
+    transition: left 0.3s;
+    box-shadow: 5px 0px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Khi mở, trượt hết ra */
+.sidebar-open {
+    left: 0px !important;
+}
+
+/* Nút mũi tên */
+.toggle-dashboard-btn {
+    position: absolute;
+    top: 10px;
+    left: 225px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Hiệu ứng lật mũi tên */
+.arrow-icon {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+/* Khi sidebar mở, mũi tên quay ngược */
+.sidebar-open .arrow-icon {
+    transform: rotate(180deg);
+}
+
+/* Danh sách điều hướng */
+.dashboard-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+/* Link bên trong sidebar */
+.dashboard-sidebar ul li {
+    margin: 15px 0;
+}
+
+/* Tạo màu sáng hơn cho link */
+.dashboard-sidebar ul li a {
+    color: #FFD700; /* Màu vàng nổi bật */
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Khi hover, đổi màu để dễ nhìn */
+.dashboard-sidebar ul li a:hover {
+    background: rgba(255, 215, 0, 0.2); /* Màu nền vàng nhạt khi hover */
+    color: #ffffff; /* Trắng sáng hơn */
+    text-decoration: underline;
+}

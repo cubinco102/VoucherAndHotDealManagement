@@ -1,0 +1,187 @@
+/* Định dạng chung cho trang searchVouchers.jsp */
+.search-voucher-page {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    position: relative; /* Đảm bảo nội dung nằm trên background */
+}
+
+/* Container chính để giữ nội dung */
+.search-voucher-container {
+    max-width: 800px;
+    margin: auto;
+    background: rgba(0, 0, 0, 0.6); /* Nền đen mờ trong suốt */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 10; /* Đảm bảo nội dung nằm trên background */
+    backdrop-filter: blur(8px); /* Làm mờ nền phía sau */
+}
+
+/* Tiêu đề */
+.search-voucher-title {
+    font-size: 28px;
+    color: #FFD700; /* Màu vàng nổi bật */
+    margin-bottom: 20px;
+}
+
+/* Nút "Create New Voucher" */
+.search-voucher-create-btn {
+    display: inline-block;
+    background: linear-gradient(315deg, rgba(101, 0, 94, 1) 0%, rgba(60, 132, 206, 1) 33%, rgba(48, 238, 226, 1) 66%, rgba(255, 165, 0, 1) 100%);
+    background-size: 400% 400%;
+    animation: gradientMove 20s ease infinite;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.search-voucher-create-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.4);
+    color: rgba(255, 255, 255, 1);
+}
+
+/* Form tìm kiếm */
+.search-voucher-form {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 8px;
+    display: inline-block;
+    text-align: left;
+}
+
+/* Input và Select */
+.search-voucher-input, .search-voucher-select {
+    width: 250px;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 5px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+/* Placeholder màu trắng nhạt */
+.search-voucher-input::placeholder, 
+.search-voucher-select option {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Chỉnh lại dropdown select */
+.search-voucher-select {
+    width: 250px;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 5px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.8); /* Nền đen */
+    color: white;
+    appearance: none; /* Ẩn kiểu mặc định của trình duyệt */
+}
+
+/* Khi mở dropdown thì nền cũng là màu đen */
+.search-voucher-select:focus {
+    outline: none;
+    border: 1px solid #FFD700; /* Viền vàng nổi bật */
+}
+
+/* Option trong dropdown */
+.search-voucher-select option {
+    background: rgba(255, 255, 255, 0.1);
+    color: white; /* Chữ trắng */
+    padding: 10px;
+}
+
+/* Khi hover vào option */
+.search-voucher-select option:hover {
+    background: #333; /* Nền xám đậm hơn */
+}
+
+
+/* Nút Submit */
+.search-voucher-submit {
+    background: linear-gradient(315deg, rgba(101, 0, 94, 1) 0%, rgba(60, 132, 206, 1) 33%, rgba(48, 238, 226, 1) 66%, rgba(255, 165, 0, 1) 100%);
+    background-size: 400% 400%;
+    animation: gradientMove 20s ease infinite;
+    color: rgba(255, 255, 255, 0.7);
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.search-voucher-submit:hover {
+    transform: scale(1.05);
+    color: rgba(255, 255, 255, 1);
+}
+
+/* Bảng kết quả */
+.search-voucher-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.search-voucher-table th, 
+.search-voucher-table td {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 10px;
+    text-align: center;
+}
+
+.search-voucher-table th {
+    background: rgba(255, 255, 255, 0.2);
+    color: #FFD700;
+}
+
+.search-voucher-table td {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Link Edit */
+.search-voucher-edit-btn {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.search-voucher-edit-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+    color: white;
+}
+
+/* Link Back */
+.search-voucher-back {
+    margin-top: 20px;
+    display: inline-block;
+    background: linear-gradient(315deg, rgba(101, 0, 94, 1) 0%, rgba(60, 132, 206, 1) 33%, rgba(48, 238, 226, 1) 66%, rgba(255, 165, 0, 1) 100%);
+    background-size: 400% 400%;
+    animation: gradientMove 20s ease infinite;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.search-voucher-back:hover {
+    transform: scale(1.05);
+    color: rgba(255, 255, 255, 1);
+}
+
+/* Animation gradient đồng bộ với background */
+@keyframes gradientMove {
+    0% { background-position: 0% 0%; }
+    50% { background-position: 100% 100%; }
+    100% { background-position: 0% 0%; }
+}

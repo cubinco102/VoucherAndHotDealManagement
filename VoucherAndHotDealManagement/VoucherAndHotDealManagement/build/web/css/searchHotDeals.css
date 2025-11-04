@@ -1,0 +1,97 @@
+/* Định dạng chung cho trang searchHotDeals.jsp */
+.search-hotdeal-page {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    position: relative; /* Đảm bảo nội dung nằm trên background */
+}
+
+/* Container chính để giữ nội dung */
+.search-hotdeal-container {
+    max-width: 800px;
+    margin: auto;
+    background: rgba(0, 0, 0, 0.6); /* Nền đen mờ trong suốt */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 10; /* Đảm bảo nội dung nằm trên background */
+    backdrop-filter: blur(8px); /* Làm mờ nền phía sau */
+}
+
+/* Tiêu đề */
+.search-hotdeal-title {
+    font-size: 28px;
+    color: #FFD700; /* Màu vàng nổi bật */
+    margin-bottom: 20px;
+}
+
+/* Nút "Create New Hot Deal" */
+.search-hotdeal-create-btn {
+    display: inline-block;
+    background: linear-gradient(315deg, rgba(101, 0, 94, 1) 0%, rgba(60, 132, 206, 1) 33%, rgba(48, 238, 226, 1) 66%, rgba(255, 165, 0, 1) 100%);
+    background-size: 400% 400%;
+    animation: gradientMove 20s ease infinite;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.search-hotdeal-create-btn:hover {
+    transform: scale(1.05);
+    color: rgba(255, 255, 255, 1);
+}
+
+/* Dropdown select */
+.search-hotdeal-select {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    border: 1px solid #FFD700;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Bảng kết quả */
+.search-hotdeal-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.search-hotdeal-table th, 
+.search-hotdeal-table td {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 10px;
+    padding-top: 10px ;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.search-hotdeal-table th {
+    background: rgba(255, 255, 255, 0.2);
+    color: #FFD700;
+}
+
+/* Link Edit/Deactivate */
+.search-hotdeal-edit-btn, .search-hotdeal-deactivate-btn {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 2.5px 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.search-hotdeal-edit-btn:hover, .search-hotdeal-deactivate-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+    color: white;
+}
+
+/* Animation gradient đồng bộ với background */
+@keyframes gradientMove {
+    0% { background-position: 0% 0%; }
+    50% { background-position: 100% 100%; }
+    100% { background-position: 0% 0%; }
+}

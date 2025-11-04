@@ -1,0 +1,82 @@
+/*///////////////////////////////*/
+/* Đảm bảo login hiển thị trên background */
+.login-page {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* Chiếm toàn bộ màn hình */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container chứa form login */
+.login-container {
+    background: rgba(0, 0, 0, 0.6); /* Màu đen mờ trong suốt */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    z-index: 10; /* Đảm bảo form login nằm trên background */
+    width: 320px;
+    backdrop-filter: blur(8px); /* Làm mờ background phía sau */
+}
+
+/* Tiêu đề Login */
+.login-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #FFD700; /* Màu vàng nổi bật trên nền đen */
+    
+}
+
+/* Input fields */
+.login-container input[type="text"],
+.login-container input[type="password"] {
+    width: 100%;
+    padding-top:  10px;
+    padding-bottom: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+/* Hiển thị lỗi */
+.login-error {
+    color: red;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+/*//////////////////////////////////*/
+/* Định dạng nút login */
+/* Nút Login với hiệu ứng gradient động */
+/* Nút Login với hiệu ứng gradient động đồng bộ với nền */
+.login-button {
+    width: 100%;
+    background: linear-gradient(315deg, rgba(101,0,94,1) 0%, rgba(60,132,206,1) 33%, rgba(48,238,226,1) 66%, rgba(255,165,0,1) 100%);
+    background-size: 400% 400%;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    animation: gradient-button 20s ease infinite; /* Đồng bộ với background */
+}
+
+/* Khi hover vào, tăng sáng */
+.login-button:hover {
+    filter: brightness(1.2);
+}
+
+/* Đồng bộ hiệu ứng gradient với background */
+@keyframes gradient-button {
+    0% { background-position: 0% 0%; }
+    50% { background-position: 100% 100%; }
+    100% { background-position: 0% 0%; }
+}
+
+
+

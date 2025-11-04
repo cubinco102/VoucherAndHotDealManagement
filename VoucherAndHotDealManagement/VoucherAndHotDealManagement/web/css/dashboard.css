@@ -1,0 +1,86 @@
+/* Định dạng chung cho trang Dashboard */
+.dashboard-page {
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Container chính của Dashboard */
+.dashboard-container {
+    max-width: 600px;
+    margin: auto;
+    background: rgba(0, 0, 0, 0.5); /* Nền tối mờ để nổi bật trên background */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Tiêu đề Dashboard */
+.dashboard-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFD700; /* Màu vàng nổi bật */
+}
+
+/* Chào mừng người dùng */
+.dashboard-welcome {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #ffffff;
+}
+
+.dashboard-username {
+    font-weight: bold;
+    color: #FFD700; /* Vàng để nổi bật */
+}
+
+/* Mô tả */
+.dashboard-description {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #ddd; /* Màu chữ dịu hơn */
+}
+
+/* Navigation */
+.dashboard-nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.dashboard-nav ul li {
+    margin: 10px 0;
+}
+
+/* Nút điều hướng với hiệu ứng gradient động */
+.dashboard-nav ul li a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+
+    /* Gradient động giống background */
+    background: linear-gradient(315deg, rgba(101, 0, 94, 1) 0%, rgba(60, 132, 206, 1) 33%, rgba(48, 238, 226, 1) 66%, rgba(255, 165, 0, 1) 100%);
+    background-size: 400% 400%;
+    animation: gradientMove 20s ease infinite; /* Tốc độ giống background */
+}
+
+/* Khi hover, sáng nhẹ nhưng giữ gradient */
+.dashboard-nav ul li a:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.4);
+}
+
+/* Animation gradient để đồng bộ màu với background */
+@keyframes gradientMove {
+    0% { background-position: 0% 0%; }
+    50% { background-position: 100% 100%; }
+    100% { background-position: 0% 0%; }
+}
+
+
+

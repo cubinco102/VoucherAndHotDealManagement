@@ -1,0 +1,102 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : Mar 10, 2025, 11:35:42 AM
+    Author     : ADMIN
+*/
+/* Định dạng chung cho trang Voucher Form */
+.voucher-form-page {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    position: relative; /* Đảm bảo nội dung nằm trên background */
+}
+
+/* Container chứa form voucher */
+.voucher-form-container {
+    max-width: 600px;
+    margin: auto;
+    background: rgba(0, 0, 0, 0.6); /* Nền đen mờ trong suốt */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 10; /* Đảm bảo nội dung nằm trên background */
+    backdrop-filter: blur(8px); /* Làm mờ nền phía sau */
+}
+
+/* Tiêu đề */
+.voucher-form-title {
+    font-size: 28px;
+    color: #FFD700; /* Màu vàng nổi bật */
+    margin-bottom: 20px;
+}
+
+/* Label */
+.voucher-form-container label {
+    display: block;
+    margin-top: 10px;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.8);
+    text-align: left;
+}
+
+/* Input và Textarea */
+.voucher-form-container input[type="text"],
+.voucher-form-container textarea {
+    width: 100%;
+    padding-bottom:12px;
+    padding-top:12px;
+    margin: 5px 0;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+/* Placeholder màu trắng nhạt */
+.voucher-form-container input::placeholder, 
+.voucher-form-container textarea::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Nút Save Voucher */
+.voucher-form-submit {
+    width: 100%;
+    padding-bottom:12px;
+    padding-top:12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: transform 0.3s, box-shadow 0.3s;
+    
+    /* Gradient động giống login & dashboard */
+    background: linear-gradient(315deg, rgba(101, 0, 94, 1) 0%, rgba(60, 132, 206, 1) 33%, rgba(48, 238, 226, 1) 66%, rgba(255, 165, 0, 1) 100%);
+    background-size: 400% 400%;
+    animation: gradientMove 20s ease infinite;
+
+    /* Màu chữ trong suốt */
+    color: rgba(255, 255, 255, 0.7);
+    text-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Hover: Sáng hơn nhưng giữ trong suốt */
+.voucher-form-submit:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.4);
+    color: rgba(255, 255, 255, 1);
+}
+
+/* Animation gradient để đồng bộ màu với background */
+@keyframes gradientMove {
+    0% { background-position: 0% 0%; }
+    50% { background-position: 100% 100%; }
+    100% { background-position: 0% 0%; }
+}
+
